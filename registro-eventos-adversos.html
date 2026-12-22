@@ -1,200 +1,97 @@
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!DOCTYPE html><html lang="pt-BR" class="no-js"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Registro de Eventos Adversos em Estudos Clínicos | Healthuture</title>
-    <meta
-      name="description"
-      content="Registro de eventos adversos em estudos clínicos com organização e rastreabilidade. Fluxo simples, coleta estruturada, auditoria e relatórios para hospitais e centros de pesquisa."
-    />
-    <link rel="canonical" href="https://healthuturesolutions.com.br/registro-eventos-adversos.html" />
-    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-    <meta name="theme-color" content="#2165aa" />
+    <meta name="description" content="Organize o registro de sintomas e eventos adversos por estudo e participante, com coleta estruturada e rastreabilidade na Healthuture Solutions.">
+    <link rel="canonical" href="https://healthuturesolutions.com.br/registro-eventos-adversos.html">
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+    <meta name="theme-color" content="#102d3d">
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Healthuture Solutions" />
-    <meta property="og:title" content="Registro de Eventos Adversos em Estudos Clínicos | Healthuture" />
-    <meta
-      property="og:description"
-      content="Coleta estruturada, rastreabilidade e auditoria no registro de eventos adversos. Ideal para hospitais e centros de pesquisa."
-    />
-    <meta property="og:url" content="https://healthuturesolutions.com.br/registro-eventos-adversos.html" />
-    <meta property="og:image" content="https://healthuturesolutions.com.br/assets/logo.png" />
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Healthuture Solutions">
+    <meta property="og:title" content="Registro de Eventos Adversos em Estudos Clínicos | Healthuture">
+    <meta property="og:description" content="Organize o registro de sintomas e eventos adversos por estudo e participante, com coleta estruturada e rastreabilidade na Healthuture Solutions.">
+    <meta property="og:url" content="https://healthuturesolutions.com.br/registro-eventos-adversos.html">
+    <meta property="og:image" content="https://healthuturesolutions.com.br/assets/logo.png">
 
-    <link rel="icon" href="assets/favicon.ico" />
-    <link rel="apple-touch-icon" href="assets/favicon.ico" />
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/logo.png" type="image/png">
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Registro de Eventos Adversos",
-        "url": "https://healthuturesolutions.com.br/registro-eventos-adversos.html",
-        "description": "Registro de eventos adversos em estudos clínicos com coleta estruturada, auditoria e relatórios.",
-        "isPartOf": {
-          "@type": "WebSite",
-          "name": "Healthuture Solutions",
-          "url": "https://healthuturesolutions.com.br/"
-        }
-      }
-    </script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Registro de Eventos Adversos",
+  "url": "https://healthuturesolutions.com.br/registro-eventos-adversos.html",
+  "description": "Organize o registro de sintomas e eventos adversos por estudo e participante, com coleta estruturada e rastreabilidade na Healthuture Solutions.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Healthuture Solutions",
+    "url": "https://healthuturesolutions.com.br/"
+  }
+}</script>
 
-    <style>
-      :root{
-        --primary:#2165aa; --primary2:#105282; --accent:#0891b2;
-        --text:#0f172a; --muted:#475569; --muted2:#64748b;
-        --bg:#f6f8fb; --card:#fff; --border:#e2e8f0;
-        --shadow:0 18px 45px rgba(2,8,23,.08);
-        --radius:18px; --max:980px;
-      }
-      *{box-sizing:border-box}
-      body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;background:var(--bg);color:var(--text)}
-      a{color:inherit;text-decoration:none}
-      .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(226,232,240,.8)}
-      .topbar-inner{max-width:var(--max);margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-      .brand{display:flex;align-items:center;gap:10px}
-      .brand img{width:44px;height:44px;object-fit:contain}
-      .brand strong{color:var(--primary);font-weight:900}
-      .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:14px;font-weight:800;font-size:14px;border:1px solid transparent;transition:.15s ease;white-space:nowrap}
-      .btn-primary{background:var(--primary);color:#fff;box-shadow:0 12px 28px rgba(33,101,170,.18)}
-      .btn-primary:hover{background:var(--primary2)}
-      .btn-outline{background:#fff;border-color:var(--border)}
-      .btn-outline:hover{box-shadow:0 12px 24px rgba(2,8,23,.06)}
-      header.hero{
-        background:
-          radial-gradient(900px 500px at 15% 20%, rgba(8,145,178,.35), transparent 60%),
-          radial-gradient(900px 500px at 85% 25%, rgba(33,101,170,.55), transparent 55%),
-          linear-gradient(120deg,#061a2c 0%,#0b3951 35%,#0d4f6b 70%,#073b4a 100%);
-        color:#fff
-      }
-      .hero-inner{max-width:var(--max);margin:0 auto;padding:56px 16px 44px}
-      .breadcrumb{font-size:13px;opacity:.9;margin-bottom:10px}
-      .hero h1{margin:0 0 10px;font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.4px}
-      .hero p{margin:0 0 18px;max-width:820px;font-size:16px;opacity:.95;line-height:1.65}
-      .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
-      .hero .btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
-      .hero .btn-outline:hover{background:rgba(255,255,255,.15)}
-      main{max-width:var(--max);margin:0 auto;padding:28px 16px 64px}
-      .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
-      @media (max-width:860px){.grid{grid-template-columns:1fr}}
-      .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
-      .card h2{margin:0 0 8px;font-size:18px;letter-spacing:-.2px}
-      .card p{margin:0;color:var(--muted);line-height:1.7}
-      .list{margin:12px 0 0;padding-left:18px;color:var(--muted);line-height:1.75}
-      .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-      @media (max-width:860px){.kpis{grid-template-columns:1fr}}
-      .kpi{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px}
-      .kpi b{display:block;font-size:14px}
-      .kpi span{display:block;margin-top:4px;color:var(--muted2);font-size:13px;line-height:1.5}
-      .cta{margin-top:22px;background:linear-gradient(120deg,rgba(8,145,178,.14),rgba(33,101,170,.10));border:1px solid rgba(8,145,178,.18);border-radius:22px;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-      @media (max-width:860px){.cta{flex-direction:column;text-align:center}}
-      .cta h3{margin:0 0 6px;font-size:18px}
-      .cta p{margin:0;color:var(--muted)}
-      footer{border-top:1px solid var(--border);background:#fff}
-      .footer-inner{max-width:var(--max);margin:0 auto;padding:18px 16px;color:var(--muted2);font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-      .footer-inner a{text-decoration:underline}
-    </style>
-  </head>
+    
+  <script>document.documentElement.classList.replace('no-js','js');</script><link rel="stylesheet" href="assets/site.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;450;500;550;600;650;700&amp;display=swap" rel="stylesheet"></head>
 
-  <body>
-    <div class="topbar">
-      <div class="topbar-inner">
-        <a class="brand" href="https://healthuturesolutions.com.br/">
-          <img src="assets/logo.png" alt="Logo Healthuture" onerror="this.onerror=null; this.src='assets/logo.svg';" />
-          <strong>Healthuture Solutions</strong>
-        </a>
-        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-          <a class="btn btn-outline" href="https://healthuturesolutions.com.br/#funcionalidades">Funcionalidades</a>
-          <a class="btn btn-primary" href="https://healthuturesolutions.com.br/#contato">Solicitar demonstração</a>
-        </div>
-      </div>
-    </div>
-
-    <header class="hero">
-      <div class="hero-inner">
-        <div class="breadcrumb">
-          <a href="https://healthuturesolutions.com.br/" style="text-decoration:underline;color:rgba(255,255,255,.92)">Início</a>
-          <span> / </span>
-          <span>Registro de eventos adversos</span>
-        </div>
-
-        <h1>Registro de Eventos Adversos em Estudos Clínicos</h1>
-        <p>
-          Estruture e centralize o registro de eventos adversos com <b>rastreabilidade</b>,
-          <b>auditoria</b> e <b>coleta padronizada</b> — reduzindo retrabalho e aumentando a segurança do processo.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://healthuturesolutions.com.br/#contato">Solicitar demonstração</a>
-          <a class="btn btn-outline" href="https://healthuturesolutions.com.br/#funcionalidades">Ver recursos</a>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <div class="grid">
-        <section class="card">
-          <h2>Coleta padronizada e fácil para a equipe</h2>
-          <p>
-            Registre eventos de forma consistente com campos definidos, contexto e histórico. Isso facilita análise e acompanhamento.
-          </p>
-          <ul class="list">
-            <li>Registro estruturado do evento (data, descrição, classificação e observações)</li>
-            <li>Organização por participante/estudo</li>
-            <li>Centralização para reduzir e-mails e planilhas</li>
-            <li>Melhor acompanhamento e continuidade do estudo</li>
-          </ul>
-        </section>
-
-        <section class="card">
-          <h2>Rastreabilidade e auditoria</h2>
-          <p>
-            Mantenha histórico de alterações e evidências do processo. Transparência e governança para operação clínica.
-          </p>
-          <ul class="list">
-            <li>Registro de atividades (quem fez, quando, o que mudou)</li>
-            <li>Permissões por perfil e controle de acesso</li>
-            <li>Relatórios para acompanhamento e revisão</li>
-            <li>Estrutura preparada para boas práticas de privacidade (LGPD)</li>
-          </ul>
-        </section>
-      </div>
-
-      <div class="kpis">
-        <div class="kpi">
-          <b>Menos retrabalho</b>
-          <span>Registro padronizado reduz idas e vindas com a equipe.</span>
-        </div>
-        <div class="kpi">
-          <b>Mais controle</b>
-          <span>Dados organizados por estudo e participante, com histórico.</span>
-        </div>
-        <div class="kpi">
-          <b>Mais segurança</b>
-          <span>Auditoria e controle de acesso ajudam a reduzir riscos.</span>
-        </div>
-      </div>
-
-      <div class="cta">
-        <div>
-          <h3>Quer ver o fluxo de registro na prática?</h3>
-          <p>Agende uma demonstração e veja como padronizar eventos adversos no seu processo.</p>
-        </div>
-        <a class="btn btn-primary" href="https://healthuturesolutions.com.br/#contato">Agendar demonstração</a>
-      </div>
-    </main>
-
-    <footer>
-      <div class="footer-inner">
-        <span>© 2026 Healthuture Solutions</span>
-        <span>
-          <a href="politica-de-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>
-          •
-          <a href="termos-de-uso.html" target="_blank" rel="noopener">Termos de Uso</a>
-        </span>
-      </div>
-    </footer>
-  </body>
-</html>
+  <body class="solution-page"><svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+        <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4M4 4h12l-2 4 2 4H4"></path></symbol>
+        <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"></path></symbol>
+        <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"></path><path d="M21 11h-4a2 2 0 0 0 0 4h4z"></path></symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"></path><path d="M7 16v-4M12 16V8M17 16v-7"></path></symbol>
+        <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 14 16 10"></path><path d="M3.3 19a10 10 0 1 1 17.4 0z"></path></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></symbol>
+        <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"></circle><path d="M2 21a7 7 0 0 1 14 0M16 4.1a4 4 0 0 1 0 7.8M22 21a7 7 0 0 0-4-6.3"></path></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></symbol>
+        <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5M12 7v5l4 2"></path></symbol>
+        <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path><path d="M12 9v4M12 17h.01"></path></symbol>
+        <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></symbol>
+        <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"></path></symbol>
+        <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3M7 15h10"></path></symbol>
+        <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"></path><path d="m3 8 9 5 9-5M12 13v8"></path></symbol>
+        <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 4h14v12H1zM15 8h4l4 4v4h-8"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></symbol>
+        <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"></path></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></symbol>
+        <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="m10.7 12.3 9.3-9.3M17 6l3 3M14 9l2 2"></path></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 6-10 7L2 6"></path></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"></path><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"></path></symbol>
+        <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></symbol>
+        <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></symbol>
+        <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"></path><path d="m2 17 10 5 10-5M2 12l10 5 10-5"></path></symbol>
+        <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"></path></symbol>
+        <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"></path><path d="M12 7v6M9 10h6M10 21v-4h4v4"></path></symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5z"></path><path d="M6 12v5c3 2 9 2 12 0v-5"></path></symbol>
+        <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8"></path><path d="M21 3v5h-5M3 21v-5h5"></path></symbol>
+        <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"></path><path d="M22 2 11 13"></path></symbol>
+        <symbol id="i-hash" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"></path></symbol>
+        <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M9.9 4.2A10 10 0 0 1 12 4c7 0 10 8 10 8a13 13 0 0 1-1.7 2.7M6.6 6.6A13 13 0 0 0 2 12s3 8 10 8a9.7 9.7 0 0 0 5.4-1.6M14.1 14.1a3 3 0 1 1-4.2-4.2M2 2l20 20"></path></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"></path></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></symbol>
+        <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"></path><path d="M8 8h8M8 12h8M8 16h5"></path></symbol>
+        <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></symbol>
+        <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 21V9M7 14l5-5 5 5M5 3h14"></path></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+        <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"></path></symbol>
+        <symbol id="i-microscope" viewBox="0 0 24 24"><path d="M6 18h8M3 22h18M14 22a7 7 0 1 0 0-14h-1"></path><path d="M9 14h2M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2zM12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"></path></symbol>
+        <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"></path></symbol>
+        <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M3 15h18M9 3v18"></path></symbol>
+        <symbol id="i-map" viewBox="0 0 24 24"><path d="m9 3-6 3v15l6-3 6 3 6-3V3l-6 3z"></path><path d="M9 3v15M15 6v15"></path></symbol>
+        <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m8.5 12 2.5 2.5 4.5-5"></path></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol><symbol id="healthuture-brand" viewBox="0 0 478 162"><image href="data:image/png;base64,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" width="478" height="162"></image></symbol></defs>
+    </svg><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="topbar" id="topbar"><div class="container topbar-inner"><a class="brand" href="index%20(2).html#home" aria-label="Healthuture Solutions, início"><svg class="brand-mark" viewBox="0 0 478 162" width="478" height="162" role="img" aria-label="Healthuture Solutions"><use href="#healthuture-brand"></use></svg></a><nav class="nav" aria-label="Navegação principal"><a href="index%20(2).html#centros">Centros e hospitais</a><a href="index%20(2).html#cro">Patrocinadores</a><a href="index%20(2).html#plataforma">A plataforma</a><a href="index%20(2).html#confianca">Confiança</a><a class="btn btn-primary" href="index%20(2).html#contato">Agendar demonstração <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></nav><button class="hamb" id="hamb" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu" type="button">Menu <svg class="i " aria-hidden="true"><use href="#i-menu"></use></svg></button></div><nav class="mobile-menu" id="mobile-menu" aria-label="Navegação móvel" hidden=""><a href="index%20(2).html#centros">Centros e hospitais</a><a href="index%20(2).html#cro">Patrocinadores</a><a href="index%20(2).html#plataforma">A plataforma</a><a href="index%20(2).html#confianca">Confiança</a><a href="index%20(2).html#perguntas">Dúvidas frequentes</a><a href="index%20(2).html#contato">Agendar demonstração <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></nav></header><nav class="topic-nav" aria-label="Soluções da plataforma"><div class="container"><a href="software-gestao-estudos-clinicos.html">Gestão de estudos</a><a href="auditoria-pesquisa-clinica.html">Auditoria e rastreabilidade</a><a href="registro-eventos-adversos.html" aria-current="page">Eventos adversos</a></div></nav>
+ <main id="conteudo">
+ <section class="solution-hero" id="inicio" aria-labelledby="solution-title"><div class="container"><nav class="breadcrumb" aria-label="Caminho da página"><a href="index%20(2).html">Início</a><span aria-hidden="true">/</span><span aria-current="page">Registro de eventos adversos</span></nav><div class="solution-hero-grid"><div data-reveal=""><span class="eyebrow">Informação organizada para acompanhar</span><h1 id="solution-title">Cada relato importa.<br>O contexto<br><em>também.</em></h1><p class="solution-lead">Organize o registro de sintomas e eventos adversos por participante e estudo. Dê à equipe uma base estruturada para consultar informações e acompanhar o histórico.</p><div class="hero-actions"><a class="btn btn-primary" href="index%20(2).html#contato">Agendar demonstração <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="btn btn-secondary" href="#recursos">Explorar os recursos <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></div><div class="solution-flow" data-reveal=""><div class="flow-top"><svg class="i" aria-hidden="true"><use href="#i-check-circle"></use></svg><span>Healthuture / Eventos adversos</span><small>ILUSTRATIVO</small></div><div class="flow-body"><span class="small-label">REGISTRO E ACOMPANHAMENTO</span><h2>Um relato com continuidade.</h2><ol><li><span class="flow-index">01</span><div><strong>Registre o relato</strong><p>Data, descrição e informações do evento.</p></div><svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></li><li><span class="flow-index">02</span><div><strong>Preserve o contexto</strong><p>Vínculo com o participante e o estudo.</p></div><svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></li><li><span class="flow-index">03</span><div><strong>Consulte o histórico</strong><p>Informações para acompanhamento e revisão.</p></div><svg class="i" aria-hidden="true"><use href="#i-check"></use></svg></li></ol><p class="flow-note">Fluxo ilustrativo de organização das informações.</p></div></div></div><nav class="section-links" aria-label="Nesta página"><span>Nesta página</span><a href="#recursos">Recursos</a><a href="#para-quem">Para sua instituição</a><a href="#detalhes">Como funciona</a></nav></div></section>
+ <section class="solution-features container" id="recursos" aria-labelledby="features-title"><div class="solution-heading" data-reveal=""><div><span class="section-number">01 / RECURSOS EM CONTEXTO</span><h2 id="features-title">Informações estruturadas.<br>Mais contexto para <em>a equipe.</em></h2></div><p>Uma rotina de registro organizada ajuda a consultar relatos e dar continuidade ao acompanhamento dos estudos.</p></div><div class="feature-grid"><article class="feature-card" data-reveal=""><div class="feature-top"><svg class="i" aria-hidden="true"><use href="#i-check-circle"></use></svg><span>01</span></div><span class="eyebrow">Padronize o registro</span><h3>Um ponto de partida mais claro</h3><p>Organize data, descrição, classificação e observações do evento em campos definidos, conforme o fluxo disponível no estudo.</p><a class="text-link" href="index%20(2).html#operacao">Conhecer o acompanhamento <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></article><article class="feature-card" data-reveal=""><div class="feature-top"><svg class="i" aria-hidden="true"><use href="#i-users"></use></svg><span>02</span></div><span class="eyebrow">Conecte o contexto</span><h3>Participante e estudo à vista</h3><p>Mantenha as informações associadas ao acompanhamento. Reduza a necessidade de reconstruir o relato a partir de controles separados.</p><a class="text-link" href="index%20(2).html#operacao">Explorar estudos e participantes <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></article><article class="feature-card" data-reveal=""><div class="feature-top"><svg class="i" aria-hidden="true"><use href="#i-history"></use></svg><span>03</span></div><span class="eyebrow">Preserve a continuidade</span><h3>Histórico para consultar e revisar</h3><p>Apoie a consulta e a revisão das informações com registros de ações relevantes e acesso definido pelo perfil de cada pessoa.</p><a class="text-link" href="index%20(2).html#confianca">Conhecer a rastreabilidade <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></article></div></section>
+ <section class="solution-audience" id="para-quem" aria-labelledby="roles-title"><div class="container"><div class="solution-heading" data-reveal=""><div><span class="section-number">02 / PARA SUA INSTITUIÇÃO</span><h2 id="roles-title">Organização na origem.<br>Contexto no <em>acompanhamento.</em></h2></div></div><div class="role-grid"><article class="institution-card" data-reveal=""><span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-microscope"></use></svg>Para centros e hospitais</span><h3>Organize os registros da equipe.</h3><p>Reúna relatos e informações do participante no contexto do estudo. Facilite a consulta ao histórico e a continuidade do acompanhamento.</p><a class="text-link" href="index%20(2).html#centros">Explorar a visão do centro <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></article><article class="institution-card" data-reveal=""><span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-briefcase"></use></svg>Para patrocinadores e CROs</span><h3>Conheça o fluxo do estudo.</h3><p>Na demonstração, avalie como os registros se conectam à operação e quais informações estão disponíveis para cada responsabilidade e perfil de acesso.</p><a class="text-link" href="index%20(2).html#cro">Explorar a visão do patrocinador <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></article></div></div></section>
+ <section class="solution-details container" id="detalhes" aria-labelledby="details-title"><div data-reveal=""><span class="section-number">03 / COMO FUNCIONA</span><h2 id="details-title">Entenda o fluxo de registro</h2><p>Conheça os recursos com a sua equipe e avalie como eles se encaixam na operação.</p><a class="text-link" href="index%20(2).html#operacao">Ver na plataforma <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div><div class="solution-accordions" data-reveal=""><details open=""><summary>Que informações fazem parte do registro?<svg class="i" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>O registro reúne informações como data, descrição, classificação e observações, associadas ao participante e ao estudo. Os campos e o fluxo devem ser avaliados no contexto da sua operação.</p></details><details><summary>Como a equipe acompanha o histórico?<svg class="i" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>As informações ficam organizadas no contexto do estudo, com controle de acesso e registros de ações relevantes para apoiar consultas e revisões.</p></details><details><summary>Como o recurso se encaixa nos processos do estudo?<svg class="i" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>O registro apoia a organização das informações. A avaliação clínica e os procedimentos de comunicação e notificação seguem as responsabilidades e os protocolos definidos para o estudo.</p></details></div></section>
+ <section class="solution-related container" aria-labelledby="related-title"><div class="related-heading"><span class="eyebrow">A pesquisa tem outras conexões</span><h2 id="related-title">Continue <em>explorando.</em></h2></div><div class="related-grid"><a class="related-link" href="software-gestao-estudos-clinicos.html"><span><svg class="i" aria-hidden="true"><use href="#i-layers"></use></svg><strong>Gestão de estudos</strong></span><svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="related-link" href="auditoria-pesquisa-clinica.html"><span><svg class="i" aria-hidden="true"><use href="#i-history"></use></svg><strong>Auditoria e rastreabilidade</strong></span><svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></section>
+ <section class="solution-cta"><div class="container" data-reveal=""><div><span class="eyebrow">Vamos conversar sobre sua operação</span><h2>Conheça o registro<br>no fluxo da <em>sua equipe.</em></h2><p>Veja como a organização das informações pode apoiar o acompanhamento dos seus estudos.</p></div><div class="cta-actions"><a class="btn btn-primary" href="index%20(2).html#contato">Agendar demonstração <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="cta-email" href="mailto:contato@healthuturesolutions.com.br">Prefere conversar por e-mail? <svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></div></section>
+ </main><footer><div class="container"><div class="footer-main"><div class="footer-brand"><a href="index%20(2).html#home" aria-label="Healthuture Solutions, início"><svg class="brand-mark" viewBox="0 0 478 162" width="478" height="162" role="img" aria-label="Healthuture Solutions"><use href="#healthuture-brand"></use></svg></a><p>Tecnologia brasileira para conectar a gestão e as pessoas que fazem a pesquisa clínica acontecer.</p></div><div class="footer-nav"><div><strong>A plataforma</strong><a href="index%20(2).html#centros">Centros e hospitais</a><a href="index%20(2).html#cro">Patrocinadores e CROs</a><a href="index%20(2).html#gestao">Analytics e portfólio</a><a href="index%20(2).html#novidades">Recursos em destaque</a></div><div><strong>Vamos conversar</strong><a href="index%20(2).html#contato">Agendar demonstração</a><a href="https://www.linkedin.com/company/healthuture-solutions/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="index%20(2).html#perguntas">Perguntas frequentes</a><a href="index%20(2).html#confianca">Confiança e governança</a></div><div><strong>Institucional</strong><a href="politica-de-privacidade.html" target="_blank" rel="noopener">Política de privacidade</a><a href="termos-de-uso.html" target="_blank" rel="noopener">Termos de uso</a><a href="software-gestao-estudos-clinicos.html">Gestão de estudos clínicos</a><a href="auditoria-pesquisa-clinica.html">Auditoria em pesquisa clínica</a><a href="registro-eventos-adversos.html">Eventos adversos</a></div></div></div><div class="footer-bottom"><span>© <span id="copyright-year">2026</span> Healthuture Solutions. Todos os direitos reservados.</span><a class="back-top" href="index%20(2).html#home">Voltar ao início <svg class="i " aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></div></footer><script src="assets/site.js" defer=""></script></body></html>
